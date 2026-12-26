@@ -8,7 +8,7 @@ npm run build      # public/index.html (CSS inlined) and .gz files
 ./bin/deploy.sh    # build, upload, check
 ```
 
-Playpen Sans is cut down to the letters in "Hey, I’m Brian" and "Coming soon". If those words change, fetch it again from
+Playpen Sans is cut down to the letters in "Hey, I’m Brian" and "Let’s talk.". If those words change, fetch it again from
 `https://fonts.googleapis.com/css2?family=Playpen+Sans:wght@700&text=...`. Both fonts are under the SIL Open Font License.
 
 ## First-time server setup (sudo, on the droplet)
