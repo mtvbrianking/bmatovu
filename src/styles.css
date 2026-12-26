@@ -60,3 +60,10 @@ body { background: var(--paper) radial-gradient(var(--dot) 1.2px, transparent 1.
 #t1:checked ~ .panels > .p1, #t2:checked ~ .panels > .p2, #t3:checked ~ .panels > .p3 { visibility: visible; }
 #t1:checked ~ .tabs .tab1, #t2:checked ~ .tabs .tab2, #t3:checked ~ .tabs .tab3 { border-bottom-color: #fbbf24; }
 #t1:focus-visible ~ .tabs .tab1, #t2:focus-visible ~ .tabs .tab2, #t3:focus-visible ~ .tabs .tab3 { outline: 2px solid #f59e0b; outline-offset: 2px; }
+
+/* Screen 3: the rubber stamp. */
+.stamp { overflow: visible; }
+.stamp .rim { fill: none; stroke: currentColor; }
+.stamp .ring { font: 700 58px var(--font-pen); letter-spacing: 0.14em; fill: currentColor; text-anchor: middle; }
+.stamp .band { stroke: currentColor; stroke-width: 12; }
+.stamp .word { font: 700 116px var(--font-pen); fill: currentColor; text-anchor: middle; }
