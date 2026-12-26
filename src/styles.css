@@ -13,6 +13,7 @@
   --font-pen: 'Playpen Sans', cursive;
   --animate-wave: wave 2.4s ease-in-out infinite;
   --animate-draw: draw 1s ease-out 0.3s both;
+  --animate-swing: swing 2.6s ease-in-out both;
   --animate-nudge: nudge 1.6s ease-in-out infinite;
 
   @keyframes wave {
@@ -20,6 +21,16 @@
     10%, 30% { rotate: 16deg; }
     20%, 40% { rotate: -8deg; }
   }
+  /* The photo swings on its pin and settles at its tilt (rotate-4). */
+  @keyframes swing {
+    0% { rotate: 18deg; }
+    20% { rotate: -9deg; }
+    40% { rotate: 12deg; }
+    60% { rotate: -1deg; }
+    80% { rotate: 6deg; }
+    100% { rotate: 4deg; }
+  }
+
   @keyframes nudge {
     0%, 100% { translate: 0 -3px; }
     50% { translate: 0 4px; }
