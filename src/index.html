@@ -135,22 +135,23 @@
         <div class="relative w-full max-w-xl self-center -rotate-1 bg-white p-3 text-center shadow-xl short:max-w-2xl short:p-1.5 dark:bg-stone-800"><span class="absolute -top-2 left-1/2 size-3.5 -translate-x-1/2 rounded-full bg-[radial-gradient(circle_at_35%_30%,#fde68a,#f59e0b_45%,#b45309)] shadow-[1px_3px_4px_rgb(0_0_0/0.35)]" aria-hidden="true"></span>
         <div class="grid gap-5 border-2 border-amber-500 px-4 py-7 tight:gap-2 tight:px-3 tight:py-3 md:gap-7 md:px-10 md:py-12 short:grid-cols-2 short:items-center short:gap-x-5 short:px-4 short:py-0.5">
         <div class="flex flex-col gap-3 tight:gap-1.5">
-        <svg class="stamp -mt-12 -mr-5 -mb-2 w-24 self-end text-red-700 tight:-mb-2 md:-mt-24 md:-mr-20 md:-mb-3 md:w-44 short:absolute short:-top-4 short:-left-3 short:m-0 short:w-20 dark:text-red-400" viewBox="0 0 600 600" role="img" aria-label="Private: invitation only">
-        <defs><filter id="ink" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".09" numOctaves="3" seed="7" /><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -9 7.1" /><feComposite in="SourceGraphic" operator="in" /></filter>
-        <path id="stamp-top" d="M78 300a222 222 0 0 1 444 0" /><path id="stamp-foot" d="M44 300a256 256 0 0 0 512 0" /></defs>
-        <g filter="url(#ink)" transform="rotate(-9 300 300)">
-        <circle cx="300" cy="300" r="286" class="rim" stroke-width="16" /><circle cx="300" cy="300" r="194" class="rim" stroke-width="6" />
-        <text class="ring"><textPath href="#stamp-top" startOffset="50%">INVITATION</textPath></text><text class="ring"><textPath href="#stamp-foot" startOffset="50%">ONLY</textPath></text>
-        <text class="ring" x="62" y="318">&#9733;</text><text class="ring" x="538" y="318">&#9733;</text>
-        <rect x="4" y="232" width="592" height="136" rx="16" class="band fill-white dark:fill-stone-800" />
-        <text class="word" x="300" y="343" textLength="530" lengthAdjust="spacingAndGlyphs">PRIVATE</text>
-        </g></svg>
         <h2 id="tour" class="font-pen text-3xl font-bold text-balance md:text-5xl tight:text-2xl ">Behind the curtain</h2><p class="text-lg leading-snug text-balance md:text-2xl tight:text-base tight:leading-tight ">What you&rsquo;ve seen is only the public part. Most of my work is private, and I show it to a few people at a time.</p></div>
         <div class="flex flex-col items-center gap-5 tight:gap-2"><ul class="space-y-3 text-left text-lg leading-snug md:space-y-4 md:text-xl tight:space-y-1.5 tight:text-base tight:leading-tight mx-auto max-w-sm">
         <li class="flex gap-2"><span class="text-amber-600 dark:text-amber-400" aria-hidden="true">✦</span><span><strong class="font-pen text-base md:text-lg tight:text-sm">Just you and me.</strong> No sales team, no slide deck.</span></li>
         <li class="flex gap-2"><span class="text-amber-600 dark:text-amber-400" aria-hidden="true">✦</span><span><strong class="font-pen text-base md:text-lg tight:text-sm">Your problem first.</strong> I pick the work closest to what you need.</span></li>
         <li class="flex gap-2"><span class="text-amber-600 dark:text-amber-400" aria-hidden="true">✦</span><span><strong class="font-pen text-base md:text-lg tight:text-sm">Kept private.</strong> What you tell me stays with me.</span></li></ul><a class="inline-flex min-h-12 items-center px-5 font-pen text-base font-bold whitespace-nowrap shadow-md transition hover:-translate-y-0.5 motion-reduce:transition-none tight:min-h-11 bg-stone-800 text-amber-100 dark:bg-amber-200 dark:text-stone-900" href="mailto:mtvbrianking@gmail.com?subject=Private%20tour">Book a private tour</a></div>
         </div>
+        <svg class="stamp pointer-events-none absolute inset-2 m-auto h-[calc(100%-1rem)] max-h-96 w-[calc(100%-1rem)] max-w-96 text-red-700 opacity-20 dark:text-red-400 dark:opacity-25" viewBox="0 0 600 600" role="img" aria-label="Private: invitation only">
+        <defs><filter id="ink" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".09" numOctaves="3" seed="7" /><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -9 7.1" /><feComposite in="SourceGraphic" operator="in" /></filter>
+        <mask id="gap" maskUnits="userSpaceOnUse" x="0" y="0" width="600" height="600"><rect width="600" height="600" fill="white" /><rect x="4" y="232" width="592" height="136" fill="black" /></mask>
+<path id="stamp-top" d="M78 300a222 222 0 0 1 444 0" /><path id="stamp-foot" d="M44 300a256 256 0 0 0 512 0" /></defs>
+        <g filter="url(#ink)" transform="rotate(-9 300 300)">
+        <g mask="url(#gap)"><circle cx="300" cy="300" r="286" class="rim" stroke-width="16" /><circle cx="300" cy="300" r="194" class="rim" stroke-width="6" /></g>
+        <text class="ring"><textPath href="#stamp-top" startOffset="50%">INVITATION</textPath></text><text class="ring"><textPath href="#stamp-foot" startOffset="50%">ONLY</textPath></text>
+        <text class="ring" x="62" y="318">&#9733;</text><text class="ring" x="538" y="318">&#9733;</text>
+        <rect x="4" y="232" width="592" height="136" rx="16" class="band" fill="none" />
+        <text class="word" x="300" y="343" textLength="530" lengthAdjust="spacingAndGlyphs">PRIVATE</text>
+        </g></svg>
         </div>
         <footer class="flex w-full max-w-5xl flex-col items-center text-sm text-stone-500 md:flex-row md:justify-between md:text-base short:flex-row short:justify-between dark:text-stone-400">
         <p>&copy; __YEAR__. Built by Brian Matovu.</p>
