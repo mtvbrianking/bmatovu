@@ -66,4 +66,4 @@ body { background: var(--paper) radial-gradient(var(--dot) 1.2px, transparent 1.
 .stamp .rim { fill: none; stroke: currentColor; }
 .stamp .ring { font: 700 58px var(--font-pen); letter-spacing: 0.14em; fill: currentColor; text-anchor: middle; }
 .stamp .band { stroke: currentColor; stroke-width: 12; }
-.stamp .word { font: 700 116px var(--font-pen); fill: currentColor; text-anchor: middle; }
+.stamp .word { font: 700 80px var(--font-pen); fill: currentColor; text-anchor: middle; }
