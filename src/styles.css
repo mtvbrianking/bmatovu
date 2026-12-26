@@ -13,12 +13,18 @@
   --font-pen: 'Playpen Sans', cursive;
   --animate-wave: wave 2.4s ease-in-out infinite;
   --animate-draw: draw 1s ease-out 0.3s both;
+  --animate-nudge: nudge 1.6s ease-in-out infinite;
 
   @keyframes wave {
     0%, 50%, 100% { rotate: 0deg; }
     10%, 30% { rotate: 16deg; }
     20%, 40% { rotate: -8deg; }
   }
+  @keyframes nudge {
+    0%, 100% { translate: 0 -3px; }
+    50% { translate: 0 4px; }
+  }
+
   @keyframes draw {
     from { stroke-dashoffset: 1; }
     to { stroke-dashoffset: 0; }
