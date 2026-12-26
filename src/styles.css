@@ -4,7 +4,7 @@
 /* The fonts are served from this site. Playpen Sans holds only the letters of the heading and the note: */
 /* change their words and fetch the subset again (see README). */
 @font-face { font-family: 'Patrick Hand'; font-weight: 400; font-display: swap; src: url('/fonts/patrick-hand.woff2') format('woff2'); }
-@font-face { font-family: 'Playpen Sans'; font-weight: 700; font-display: swap; src: url('/fonts/playpen-700-v2.woff2') format('woff2'); }
+@font-face { font-family: 'Playpen Sans'; font-weight: 700; font-display: swap; src: url('/fonts/playpen-700-v3.woff2') format('woff2'); }
 
 @custom-variant short (@media (max-height: 480px));
 
@@ -28,3 +28,9 @@
 :root { --paper: #fbf7ee; --dot: #d9cfbb; }
 @media (prefers-color-scheme: dark) { :root { --paper: #17161c; --dot: #34313f; } }
 body { background: var(--paper) radial-gradient(var(--dot) 1.2px, transparent 1.3px) 0 0 / 22px 22px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
