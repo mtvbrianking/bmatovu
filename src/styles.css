@@ -7,6 +7,8 @@
 @font-face { font-family: 'Playpen Sans'; font-weight: 700; font-display: swap; src: url('/fonts/playpen-700-v3.woff2') format('woff2'); }
 
 @custom-variant short (@media (max-height: 480px));
+/* Every phone: the tab names the group, and rows close up. Declared after `short`, so it wins over it. */
+@custom-variant tight (@media (max-height: 700px));
 
 @theme {
   --font-hand: 'Patrick Hand', cursive;
@@ -51,3 +53,10 @@ body { background: var(--paper) radial-gradient(var(--dot) 1.2px, transparent 1.
     scroll-behavior: smooth;
   }
 }
+
+/* Screen 2: the three panels share one cell and the checked radio shows its own. */
+.panels { display: grid; min-width: 0; }
+.panel { grid-area: 1 / 1; visibility: hidden; }
+#t1:checked ~ .panels > .p1, #t2:checked ~ .panels > .p2, #t3:checked ~ .panels > .p3 { visibility: visible; }
+#t1:checked ~ .tabs .tab1, #t2:checked ~ .tabs .tab2, #t3:checked ~ .tabs .tab3 { border-bottom-color: #fbbf24; }
+#t1:focus-visible ~ .tabs .tab1, #t2:focus-visible ~ .tabs .tab2, #t3:focus-visible ~ .tabs .tab3 { outline: 2px solid #f59e0b; outline-offset: 2px; }
